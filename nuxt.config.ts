@@ -38,6 +38,7 @@ export default defineNuxtConfig({
   // redirige por idioma del navegador: ES es el idioma base y EN se elige con
   // el selector del header.
   i18n: {
+    baseUrl: "https://codegahp.com",
     strategy: "prefix_except_default",
     defaultLocale: "es",
     locales: [

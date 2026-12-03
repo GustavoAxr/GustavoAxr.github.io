@@ -20,6 +20,7 @@ import {
   FileSpreadsheet,
   QrCode,
   ChevronLeft,
+  ChevronDown,
   Paperclip,
   Mic,
   Smile,
@@ -28,14 +29,84 @@ import CloccShowcase from "@/components/landing/CloccShowcase.vue";
 import IPhoneFrame from "@/components/landing/IPhoneFrame.vue";
 import CloccAppMovil from "@/components/mockup/clocc/CloccAppMovil.vue";
 
-const { t } = useI18n({ useScope: "local" });
+const { t, locale } = useI18n({ useScope: "local" });
+
+const CLOCC_OG_IMAGE = "https://codegahp.com/img/clocc/panel-claro.webp";
 
 useSeoMeta({
   title: () => t("seo.title"),
   description: () => t("seo.description"),
+  keywords: () => t("seo.keywords"),
   ogTitle: () => t("seo.ogTitle"),
   ogDescription: () => t("seo.ogDescription"),
+  ogImage: CLOCC_OG_IMAGE,
+  twitterTitle: () => t("seo.ogTitle"),
+  twitterDescription: () => t("seo.ogDescription"),
+  twitterImage: CLOCC_OG_IMAGE,
 });
+
+// Preguntas frecuentes (visibles y enlazadas al schema FAQPage)
+const faqs = computed(() => [
+  { q: t("faq.q1"), a: t("faq.a1") },
+  { q: t("faq.q2"), a: t("faq.a2") },
+  { q: t("faq.q3"), a: t("faq.a3") },
+  { q: t("faq.q4"), a: t("faq.a4") },
+  { q: t("faq.q5"), a: t("faq.a5") },
+  { q: t("faq.q6"), a: t("faq.a6") },
+]);
+
+// Datos estructurados (JSON-LD): SoftwareApplication + FAQPage
+useHead(() => ({
+  script: [
+    {
+      type: "application/ld+json",
+      innerHTML: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        name: "Clocc",
+        alternateName: "Clocc — Control de Asistencia y Relojes Checadores",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web, iOS, Android, Windows, Linux",
+        url:
+          locale.value === "en"
+            ? "https://codegahp.com/en/servicios/clocc"
+            : "https://codegahp.com/servicios/clocc",
+        image: CLOCC_OG_IMAGE,
+        description: t("seo.jsonLdDesc"),
+        keywords: t("seo.keywords"),
+        inLanguage: locale.value === "en" ? "en-US" : "es-MX",
+        featureList: [
+          t("feat.f1.title"),
+          t("feat.f2.title"),
+          t("feat.f3.title"),
+          t("feat.f4.title"),
+          t("feat.f5.title"),
+          t("feat.f6.title"),
+        ],
+        publisher: {
+          "@type": "Organization",
+          name: "CODEGAHP",
+          url: "https://codegahp.com",
+        },
+      }),
+    },
+    {
+      type: "application/ld+json",
+      innerHTML: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faqs.value.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.a,
+          },
+        })),
+      }),
+    },
+  ],
+}));
 
 // Cómo encaja con la infraestructura que ya tienes (relojes → agente → nube)
 const steps = computed(() => [
@@ -488,6 +559,53 @@ const telegram = computed(() => [
       </div>
     </section>
 
+    <!-- ============ PREGUNTAS FRECUENTES ============ -->
+    <section
+      id="clocc-faq"
+      class="border-t border-slate-100 dark:border-slate-900"
+    >
+      <div class="container mx-auto max-w-3xl px-4 py-16 lg:py-20">
+        <div class="mb-12 text-center">
+          <span
+            class="text-xs font-semibold uppercase tracking-[0.2em] text-primary"
+          >
+            {{ t("faq.eyebrow") }}
+          </span>
+          <h2
+            class="mt-3 text-3xl font-bold text-slate-900 dark:text-white md:text-4xl"
+          >
+            {{ t("faq.title1") }}
+            <span
+              class="bg-gradient-to-r from-sky-500 to-green-500 bg-clip-text text-transparent"
+              >{{ t("faq.title2") }}</span
+            >
+          </h2>
+        </div>
+
+        <div class="space-y-3">
+          <details
+            v-for="faq in faqs"
+            :key="faq.q"
+            class="group overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900/50"
+          >
+            <summary
+              class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 font-semibold text-slate-900 transition-colors hover:text-primary dark:text-white dark:hover:text-primary [&::-webkit-details-marker]:hidden"
+            >
+              {{ faq.q }}
+              <ChevronDown
+                class="h-5 w-5 shrink-0 text-slate-400 transition-transform group-open:rotate-180"
+              />
+            </summary>
+            <p
+              class="px-5 pb-5 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+            >
+              {{ faq.a }}
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ CTA ============ -->
     <section class="container mx-auto max-w-7xl px-4 pb-20">
       <div
@@ -515,21 +633,23 @@ const telegram = computed(() => [
 {
   "es": {
     "seo": {
-      "title": "Clocc - CODEGAHP | Control de asistencia y cumplimiento del personal",
-      "description": "Clocc conecta tus relojes actuales, registra la asistencia en gabinete o home office y llega a cada auditoría con la evidencia lista. Con asistente en Telegram y sin cambiar tu infraestructura.",
-      "ogTitle": "Clocc — Asistencia y cumplimiento del personal | CODEGAHP",
-      "ogDescription": "Registro de asistencia con tus relojes actuales, home office con geocerca, vacaciones y permisos con autorización de RRHH, y reportes listos para auditar."
+      "title": "Clocc — Control de Asistencia, Relojes Checadores y NOM-035 · CODEGAHP",
+      "description": "Clocc centraliza el registro de tus relojes checadores, controla la asistencia en oficina o home office con geocerca (NOM-037) y genera evidencia lista para auditorías laborales y cumplimiento NOM-035, con asistente en Telegram.",
+      "keywords": "Clocc, registro de relojes checadores, reloj checador en la nube, control de asistencia, NOM-035, NOM-037 teletrabajo, home office geocerca, control de asistencia México, software para reloj checador, horas extra, retardos, CODEGAHP",
+      "ogTitle": "Clocc — Control de Asistencia, Relojes Checadores y NOM-035 · CODEGAHP",
+      "ogDescription": "Conecta tus relojes checadores actuales, controla asistencia en oficina o home office con geocerca (NOM-037) y llega listo a auditorías y cumplimiento NOM-035.",
+      "jsonLdDesc": "Clocc es el software de CODEGAHP para el registro de relojes checadores, control de asistencia en oficina o home office con geocerca (NOM-037), control de jornadas, retardos, horas extra, vacaciones y evidencia lista para auditorías laborales y cumplimiento NOM-035 en México."
     },
     "hero": {
       "tagBefore": "Asistencia y cumplimiento del personal,",
       "tagHighlight": "sin cambiar tu infraestructura",
-      "subtitle": "Conecta los relojes que ya tienes, registra la asistencia en gabinete o home office y llega a cada auditoría con la evidencia lista y ordenada.",
+      "subtitle": "Conecta los relojes checadores que ya tienes, registra la asistencia en gabinete o home office con geocerca y llega a cada auditoría —incluida NOM-035 y teletrabajo (NOM-037)— con la evidencia lista y ordenada.",
       "ctaPrimary": "Ir al sitio",
       "ctaSecondary": "Hablar con el equipo",
       "points": {
-        "p1": "Usa tus relojes actuales",
-        "p2": "Gabinete o home office",
-        "p3": "Listo para auditorías",
+        "p1": "Usa tus relojes checadores actuales",
+        "p2": "Gabinete o home office (NOM-037)",
+        "p3": "Evidencia para auditorías y NOM-035",
         "p4": "Asistente en Telegram"
       }
     },
@@ -561,11 +681,11 @@ const telegram = computed(() => [
     },
     "how": {
       "eyebrow": "Se conecta a lo que ya tienes",
-      "title": "Sin reemplazar tus equipos",
-      "subtitle": "Clocc se apoya en tus relojes actuales y en tu propia red; tú solo supervisas.",
+      "title": "Sin reemplazar tus relojes checadores",
+      "subtitle": "Clocc centraliza el registro de tus relojes checadores actuales dentro de tu propia red; tú solo supervisas desde la nube.",
       "s1": {
-        "title": "Tus relojes de siempre",
-        "desc": "Aprovecha los relojes y checadores que ya tienes en planta. No compras equipo nuevo ni migras nada."
+        "title": "Tus relojes checadores de siempre",
+        "desc": "Aprovecha los relojes checadores y lectores biométricos que ya tienes en planta. No compras equipo nuevo ni migras nada."
       },
       "s2": {
         "title": "Un agente en tu red",
@@ -605,14 +725,31 @@ const telegram = computed(() => [
       }
     },
     "comply": {
-      "eyebrow": "Pensado para cumplir",
-      "title": "Llega tranquilo a cada auditoría",
-      "subtitle": "El registro remoto no abre puertas fuera de la geocerca, y cada movimiento queda como evidencia lista para revisar.",
-      "c1": "El acceso a puertas solo se abre dentro de la geocerca: el registro de home office no la desbloquea.",
-      "c2": "Registros formales por persona y por empresa, con reportes y correos automáticos.",
-      "c3": "Comprobantes y evidencia ordenada, listos para presentar en una auditoría.",
-      "tagRemote": "Gabinete o home office",
+      "eyebrow": "Pensado para cumplir (NOM-035 y NOM-037)",
+      "title": "Llega tranquilo a cada auditoría laboral",
+      "subtitle": "Documenta jornadas, horas extra, descansos y trabajo remoto con geocerca para respaldar el cumplimiento de la NOM-035, la NOM-037 de teletrabajo y revisiones de la STPS.",
+      "c1": "El acceso a puertas solo se abre dentro de la geocerca: el registro de home office (NOM-037) nunca desbloquea puertas físicas.",
+      "c2": "Registros formales de jornadas, retardos y horas extra por persona y por empresa, base clave para prevención de sobrecarga laboral en la NOM-035.",
+      "c3": "Comprobantes de vacaciones, permisos firmados y evidencia ordenada, listos para presentar en una auditoría.",
+      "tagRemote": "Gabinete o home office (NOM-037)",
       "tagMulti": "Datos aislados por empresa"
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title1": "Dudas comunes sobre ",
+      "title2": "Clocc",
+      "q1": "¿Cómo funciona el registro de relojes checadores en Clocc?",
+      "a1": "Un agente ligero se instala en un equipo o servidor dentro de tu red local y recoge automáticamente las checadas de tus relojes checadores para sincronizarlas en la nube. Así consultas entradas, salidas, retardos y horas extra en tiempo real sin cambiar tu hardware.",
+      "q2": "¿Clocc ayuda a cumplir con la NOM-035 y la NOM-037?",
+      "a2": "Sí. Clocc mantiene registros verificables de jornadas laborales, horas extra, faltas, vacaciones y permisos con autorización de RRHH —evidencia clave para gestionar cargas de trabajo bajo la NOM-035— y ofrece registro de home office delimitado por geocerca para respaldar el esquema de teletrabajo de la NOM-037.",
+      "q3": "¿Tengo que cambiar mis relojes checadores actuales para usar Clocc?",
+      "a3": "No. Clocc está diseñado para conectarse a los relojes checadores que ya tienes operando en tus oficinas o plantas, evitando compras innecesarias de equipo o migraciones complejas.",
+      "q4": "¿Cómo funciona el registro de asistencia en home office?",
+      "a4": "El colaborador registra su entrada y salida desde su teléfono dentro de la geocerca que tú defines en el mapa. El registro remoto queda documentado en su expediente, pero nunca abre puertas físicas ni accesos de planta.",
+      "q5": "¿Puedo manejar varias razones sociales con los mismos relojes checadores?",
+      "a5": "Sí. En Clocc cada razón social tiene sus datos y expedientes aislados: cada registro de asistencia pertenece a la empresa que emplea a la persona, sin mezclar reportes aunque compartan ubicación física o relojes checadores.",
+      "q6": "¿Qué reportes genera Clocc y cómo se usan con Telegram?",
+      "a6": "Puedes exportar reportes de asistencia, horas trabajadas, retardos, faltas y tiempo extra en Excel, PDF o Word desde la consola web o pidiéndoselos directamente en lenguaje natural al asistente de Clocc en Telegram."
     },
     "cta": {
       "title": "Ordena la asistencia de tu equipo con Clocc",
@@ -622,21 +759,23 @@ const telegram = computed(() => [
   },
   "en": {
     "seo": {
-      "title": "Clocc - CODEGAHP | Staff attendance and compliance control",
-      "description": "Clocc connects to your current time clocks, records attendance on-site or from home, and gets you to every audit with the evidence ready. With a Telegram assistant and without changing your infrastructure.",
-      "ogTitle": "Clocc — Staff attendance and compliance | CODEGAHP",
-      "ogDescription": "Attendance tracking with your current time clocks, home office with geofencing, vacations and permits with HR approval, and audit-ready reports."
+      "title": "Clocc — Time Clock Attendance Tracking & NOM-035 Compliance · CODEGAHP",
+      "description": "Clocc centralizes your existing time clocks, tracks on-site and geofenced home office attendance (NOM-037), and delivers audit-ready evidence for labor compliance and NOM-035, with a Telegram assistant.",
+      "keywords": "Clocc, time clock software, attendance tracking, cloud time clock, NOM-035, NOM-037 remote work, geofenced home office, overtime tracking, HR attendance Mexico, CODEGAHP",
+      "ogTitle": "Clocc — Time Clock Attendance & NOM-035 Compliance · CODEGAHP",
+      "ogDescription": "Connect your existing time clocks, track on-site or geofenced home office attendance (NOM-037), and stay ready for audits and NOM-035 compliance.",
+      "jsonLdDesc": "Clocc by CODEGAHP centralizes existing time clocks, on-site and geofenced home office attendance (NOM-037), shifts, overtime, vacations and audit-ready evidence for NOM-035 labor compliance in Mexico."
     },
     "hero": {
       "tagBefore": "Staff attendance and compliance,",
       "tagHighlight": "without changing your infrastructure",
-      "subtitle": "Connect the time clocks you already have, record attendance on-site or from home, and reach every audit with the evidence ready and organized.",
+      "subtitle": "Connect the time clocks you already have, record attendance on-site or from home with geofencing, and reach every audit — including NOM-035 and remote work (NOM-037) — with organized evidence.",
       "ctaPrimary": "Go to site",
       "ctaSecondary": "Talk to the team",
       "points": {
-        "p1": "Works with your current clocks",
-        "p2": "On-site or home office",
-        "p3": "Audit-ready",
+        "p1": "Works with your current time clocks",
+        "p2": "On-site or home office (NOM-037)",
+        "p3": "Audit & NOM-035 ready",
         "p4": "Telegram assistant"
       }
     },
@@ -712,14 +851,31 @@ const telegram = computed(() => [
       }
     },
     "comply": {
-      "eyebrow": "Built to stay compliant",
-      "title": "Reach every audit with peace of mind",
-      "subtitle": "Remote check-in doesn't open doors outside the geofence, and every action is kept as evidence ready to review.",
-      "c1": "Door access only opens inside the geofence: a home-office check-in never unlocks it.",
-      "c2": "Formal records per person and per company, with automatic reports and emails.",
-      "c3": "Receipts and organized evidence, ready to present in an audit.",
-      "tagRemote": "On-site or home office",
+      "eyebrow": "Built to stay compliant (NOM-035 & NOM-037)",
+      "title": "Reach every labor audit with peace of mind",
+      "subtitle": "Document shifts, overtime, rest days and geofenced remote work to support NOM-035, NOM-037 telework and labor inspection readiness.",
+      "c1": "Door access only opens inside the geofence: a home-office check-in (NOM-037) never unlocks physical doors.",
+      "c2": "Formal shift, lateness and overtime logs per person and company, supporting workload monitoring under NOM-035.",
+      "c3": "Signed leave receipts and organized evidence, ready to present in an audit.",
+      "tagRemote": "On-site or home office (NOM-037)",
       "tagMulti": "Data isolated per company"
+    },
+    "faq": {
+      "eyebrow": "Frequently asked questions",
+      "title1": "Common questions about ",
+      "title2": "Clocc",
+      "q1": "How does time clock tracking work in Clocc?",
+      "a1": "A lightweight agent runs on a computer or server inside your local network and automatically collects check-ins from your time clocks to sync them to the cloud, giving you real-time visibility into attendance, tardiness and overtime.",
+      "q2": "Does Clocc help with NOM-035 and NOM-037 compliance?",
+      "a2": "Yes. Clocc keeps verifiable records of shifts, overtime, absences, vacations and HR-approved permits — key evidence for workload control under NOM-035 — and provides geofenced remote check-in to back up NOM-037 telework policies.",
+      "q3": "Do I need to replace my current time clocks to use Clocc?",
+      "a3": "No. Clocc connects to the time clocks you already operate on-site, so you avoid buying new hardware or running complex migrations.",
+      "q4": "How does home-office attendance work?",
+      "a4": "Employees clock in and out from their phone within a geofence you set on the map. Remote check-ins are logged in their record without ever unlocking physical office doors.",
+      "q5": "Can I manage multiple legal entities with the same time clocks?",
+      "a5": "Yes. Each legal entity has isolated data and employee files: every attendance record belongs to the employing company, keeping reports separate even when sharing a site or time clocks.",
+      "q6": "What reports does Clocc generate and how does Telegram work?",
+      "a6": "You can export attendance, hours worked, tardiness, absences and overtime in Excel, PDF or Word from the web console or by asking Clocc's Telegram bot in plain language."
     },
     "cta": {
       "title": "Get your team's attendance in order with Clocc",
