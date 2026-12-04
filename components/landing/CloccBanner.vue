@@ -161,10 +161,10 @@ const { t } = useI18n({ useScope: "local" });
 {
   "es": {
     "title": "Cada registro, con su evidencia lista",
-    "desc": "Clocc conecta los relojes checadores que ya tienes, registra la asistencia en gabinete o home office (NOM-037) y entrega evidencia lista para auditorías y NOM-035 — incluso por Telegram.",
+    "desc": "Clocc conecta los relojes checadores que ya tienes, controla la asistencia para la jornada de 40 horas en oficina o home office (NOM-037) y entrega evidencia lista para cumplimiento normativo y NOM-035 — incluso por Telegram.",
     "cta": "Conoce Clocc",
     "b1": "Tus relojes checadores",
-    "b2": "NOM-035 y home office",
+    "b2": "Jornada de 40 h · NOM-035",
     "b3": "Asistente en Telegram",
     "alt": "Panel de asistencia de Clocc: horas trabajadas, retardos, faltas y tiempo extra",
     "chip1": "Entrada registrada",
@@ -174,10 +174,10 @@ const { t } = useI18n({ useScope: "local" });
   },
   "en": {
     "title": "Every record, with its evidence ready",
-    "desc": "Clocc connects the time clocks you already have, records on-site or geofenced home office attendance (NOM-037) and delivers NOM-035 audit-ready reports — even through Telegram.",
+    "desc": "Clocc connects the time clocks you already have, tracks 40-hour workweek attendance on-site or from home (NOM-037) and delivers NOM-035 compliance reports — even through Telegram.",
     "cta": "Meet Clocc",
     "b1": "Your current time clocks",
-    "b2": "NOM-035 & home office",
+    "b2": "40-hour week · NOM-035",
     "b3": "Telegram assistant",
     "alt": "Clocc attendance dashboard: hours worked, late arrivals, absences and overtime",
     "chip1": "Clock-in recorded",

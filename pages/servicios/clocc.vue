@@ -64,6 +64,7 @@ const faqs = computed(() => [
   { q: t("faq.q4"), a: t("faq.a4") },
   { q: t("faq.q5"), a: t("faq.a5") },
   { q: t("faq.q6"), a: t("faq.a6") },
+  { q: t("faq.q7"), a: t("faq.a7") },
 ]);
 
 // Datos estructurados (JSON-LD): SoftwareApplication + FAQPage
@@ -592,7 +593,7 @@ const telegram = computed(() => [
           </p>
         </div>
 
-        <div class="grid gap-6 md:grid-cols-3">
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           <NuxtLinkLocale
             v-for="g in guides"
             :key="g.slug"
@@ -713,23 +714,23 @@ const telegram = computed(() => [
 {
   "es": {
     "seo": {
-      "title": "Clocc — Control de Asistencia, Relojes Checadores y NOM-035 · CODEGAHP",
-      "description": "Clocc centraliza el registro de tus relojes checadores, controla la asistencia en oficina o home office con geocerca (NOM-037) y genera evidencia lista para auditorías laborales y cumplimiento NOM-035, con asistente en Telegram.",
-      "keywords": "Clocc, registro de relojes checadores, reloj checador en la nube, control de asistencia, NOM-035, NOM-037 teletrabajo, home office geocerca, control de asistencia México, software para reloj checador, horas extra, retardos, CODEGAHP",
-      "ogTitle": "Clocc — Control de Asistencia, Relojes Checadores y NOM-035 · CODEGAHP",
-      "ogDescription": "Conecta tus relojes checadores actuales, controla asistencia en oficina o home office con geocerca (NOM-037) y llega listo a auditorías y cumplimiento NOM-035.",
-      "jsonLdDesc": "Clocc es el software de CODEGAHP para el registro de relojes checadores, control de asistencia en oficina o home office con geocerca (NOM-037), control de jornadas, retardos, horas extra, vacaciones y evidencia lista para auditorías laborales y cumplimiento NOM-035 en México."
+      "title": "Clocc — Control de Asistencia, Jornada de 40 Horas, Relojes Checadores y NOM-035 · CODEGAHP",
+      "description": "Clocc centraliza el registro electrónico de tus relojes checadores, controla la asistencia para la jornada de 40 horas laborales en oficina o home office con geocerca (NOM-037) y respalda el cumplimiento normativo y NOM-035, con asistente en Telegram.",
+      "keywords": "Clocc, control de asistencia jornada de 40 horas, jornada laboral 40 horas México, cumplimiento normativo 40 horas, registro de relojes checadores, reloj checador en la nube, control de asistencia, NOM-035, NOM-037 teletrabajo, home office geocerca, registro electrónico de jornada laboral, horas extra, retardos, CODEGAHP",
+      "ogTitle": "Clocc — Control de Asistencia, Jornada de 40 Horas y Cumplimiento Normativo · CODEGAHP",
+      "ogDescription": "Conecta tus relojes checadores actuales, lleva el control de asistencia para la jornada de 40 horas y home office (NOM-037) y llega listo a auditorías y cumplimiento NOM-035.",
+      "jsonLdDesc": "Clocc es el software de CODEGAHP para el registro electrónico de relojes checadores, control de asistencia para la jornada laboral de 40 horas, oficina o home office con geocerca (NOM-037), control de horas ordinarias y extra, vacaciones y evidencia lista para cumplimiento normativo y NOM-035 en México."
     },
     "hero": {
-      "tagBefore": "Asistencia y cumplimiento del personal,",
+      "tagBefore": "Asistencia y cumplimiento normativo,",
       "tagHighlight": "sin cambiar tu infraestructura",
-      "subtitle": "Conecta los relojes checadores que ya tienes, registra la asistencia en gabinete o home office con geocerca y llega a cada auditoría —incluida NOM-035 y teletrabajo (NOM-037)— con la evidencia lista y ordenada.",
+      "subtitle": "Conecta los relojes checadores que ya tienes, lleva el control de asistencia para la jornada de 40 horas en oficina o home office con geocerca y llega a cada auditoría —NOM-035, NOM-037 y STPS— con la evidencia lista y ordenada.",
       "ctaPrimary": "Ir al sitio",
       "ctaSecondary": "Hablar con el equipo",
       "points": {
         "p1": "Usa tus relojes checadores actuales",
-        "p2": "Gabinete o home office (NOM-037)",
-        "p3": "Evidencia para auditorías y NOM-035",
+        "p2": "Jornada de 40 horas y horas extra",
+        "p3": "Cumplimiento NOM-035 y NOM-037",
         "p4": "Asistente en Telegram"
       }
     },
@@ -805,19 +806,19 @@ const telegram = computed(() => [
       }
     },
     "comply": {
-      "eyebrow": "Pensado para cumplir (NOM-035 y NOM-037)",
+      "eyebrow": "Cumplimiento normativo (Jornada de 40 h, NOM-035 y NOM-037)",
       "title": "Llega tranquilo a cada auditoría laboral",
-      "subtitle": "Documenta jornadas, horas extra, descansos y trabajo remoto con geocerca para respaldar el cumplimiento de la NOM-035, la NOM-037 de teletrabajo y revisiones de la STPS.",
+      "subtitle": "Documenta electrónicamente jornadas de 40 horas, tiempo extra, descansos y trabajo remoto con geocerca para respaldar el cumplimiento normativo, la NOM-035, la NOM-037 y revisiones de la STPS.",
       "c1": "El acceso a puertas solo se abre dentro de la geocerca: el registro de home office (NOM-037) nunca desbloquea puertas físicas.",
-      "c2": "Registros formales de jornadas, retardos y horas extra por persona y por empresa, base clave para prevención de sobrecarga laboral en la NOM-035.",
+      "c2": "Registro electrónico formal de jornadas de 40 horas, retardos y horas extra por persona y empresa, respaldo clave para la norma laboral y la NOM-035.",
       "c3": "Comprobantes de vacaciones, permisos firmados y evidencia ordenada, listos para presentar en una auditoría.",
       "tagRemote": "Gabinete o home office (NOM-037)",
       "tagMulti": "Datos aislados por empresa"
     },
     "guides": {
       "eyebrow": "Guías prácticas",
-      "title": "Aprende más sobre relojes checadores, NOM-035 y NOM-037",
-      "subtitle": "Recursos claros para implementar control de asistencia en la nube y respaldar tus auditorías laborales.",
+      "title": "Aprende más sobre jornada de 40 horas, relojes checadores, NOM-035 y NOM-037",
+      "subtitle": "Recursos claros para implementar control de asistencia en la nube y respaldar tu cumplimiento normativo.",
       "read": "Leer guía",
       "viewAll": "Ver todas las guías"
     },
@@ -836,7 +837,9 @@ const telegram = computed(() => [
       "q5": "¿Puedo manejar varias razones sociales con los mismos relojes checadores?",
       "a5": "Sí. En Clocc cada razón social tiene sus datos y expedientes aislados: cada registro de asistencia pertenece a la empresa que emplea a la persona, sin mezclar reportes aunque compartan ubicación física o relojes checadores.",
       "q6": "¿Qué reportes genera Clocc y cómo se usan con Telegram?",
-      "a6": "Puedes exportar reportes de asistencia, horas trabajadas, retardos, faltas y tiempo extra en Excel, PDF o Word desde la consola web o pidiéndoselos directamente en lenguaje natural al asistente de Clocc en Telegram."
+      "a6": "Puedes exportar reportes de asistencia, horas trabajadas, retardos, faltas y tiempo extra en Excel, PDF o Word desde la consola web o pidiéndoselos directamente en lenguaje natural al asistente de Clocc en Telegram.",
+      "q7": "¿Clocc sirve para el control de asistencia de la jornada laboral de 40 horas?",
+      "a7": "Sí. Clocc lleva el registro electrónico formal de entradas, salidas, horas ordinarias acumuladas y tiempo extra por trabajador y por empresa, ayudándote a cumplir con la normativa de la jornada de 40 horas y llegar con evidencia lista a cualquier inspección laboral."
     },
     "cta": {
       "title": "Ordena la asistencia de tu equipo con Clocc",
@@ -846,23 +849,23 @@ const telegram = computed(() => [
   },
   "en": {
     "seo": {
-      "title": "Clocc — Time Clock Attendance Tracking & NOM-035 Compliance · CODEGAHP",
-      "description": "Clocc centralizes your existing time clocks, tracks on-site and geofenced home office attendance (NOM-037), and delivers audit-ready evidence for labor compliance and NOM-035, with a Telegram assistant.",
-      "keywords": "Clocc, time clock software, attendance tracking, cloud time clock, NOM-035, NOM-037 remote work, geofenced home office, overtime tracking, HR attendance Mexico, CODEGAHP",
-      "ogTitle": "Clocc — Time Clock Attendance & NOM-035 Compliance · CODEGAHP",
-      "ogDescription": "Connect your existing time clocks, track on-site or geofenced home office attendance (NOM-037), and stay ready for audits and NOM-035 compliance.",
-      "jsonLdDesc": "Clocc by CODEGAHP centralizes existing time clocks, on-site and geofenced home office attendance (NOM-037), shifts, overtime, vacations and audit-ready evidence for NOM-035 labor compliance in Mexico."
+      "title": "Clocc — 40-Hour Workweek Attendance, Time Clocks & NOM-035 Compliance · CODEGAHP",
+      "description": "Clocc centralizes your existing time clocks, tracks attendance for Mexico's 40-hour workweek on-site or via geofenced home office (NOM-037), and delivers audit-ready evidence for labor compliance and NOM-035, with a Telegram assistant.",
+      "keywords": "Clocc, 40-hour workweek attendance Mexico, labor compliance, time clock software, attendance tracking, cloud time clock, NOM-035, NOM-037 remote work, geofenced home office, overtime tracking, CODEGAHP",
+      "ogTitle": "Clocc — 40-Hour Workweek Attendance & Labor Compliance · CODEGAHP",
+      "ogDescription": "Connect your existing time clocks, track 40-hour workweek and geofenced home office attendance (NOM-037), and stay ready for audits and NOM-035 compliance.",
+      "jsonLdDesc": "Clocc by CODEGAHP centralizes existing time clocks, electronic attendance tracking for Mexico's 40-hour workweek, geofenced home office (NOM-037), overtime, vacations and audit-ready evidence for NOM-035 labor compliance."
     },
     "hero": {
-      "tagBefore": "Staff attendance and compliance,",
+      "tagBefore": "Attendance and labor compliance,",
       "tagHighlight": "without changing your infrastructure",
-      "subtitle": "Connect the time clocks you already have, record attendance on-site or from home with geofencing, and reach every audit — including NOM-035 and remote work (NOM-037) — with organized evidence.",
+      "subtitle": "Connect the time clocks you already have, track attendance for the 40-hour workweek on-site or from home with geofencing, and reach every audit — NOM-035, NOM-037 and labor inspections — with organized evidence.",
       "ctaPrimary": "Go to site",
       "ctaSecondary": "Talk to the team",
       "points": {
         "p1": "Works with your current time clocks",
-        "p2": "On-site or home office (NOM-037)",
-        "p3": "Audit & NOM-035 ready",
+        "p2": "40-hour workweek & overtime tracking",
+        "p3": "NOM-035 & NOM-037 compliance",
         "p4": "Telegram assistant"
       }
     },
@@ -938,19 +941,19 @@ const telegram = computed(() => [
       }
     },
     "comply": {
-      "eyebrow": "Built to stay compliant (NOM-035 & NOM-037)",
+      "eyebrow": "Labor compliance (40-hour week, NOM-035 & NOM-037)",
       "title": "Reach every labor audit with peace of mind",
-      "subtitle": "Document shifts, overtime, rest days and geofenced remote work to support NOM-035, NOM-037 telework and labor inspection readiness.",
+      "subtitle": "Electronically document 40-hour workweeks, overtime, rest days and geofenced remote work to support labor compliance, NOM-035, NOM-037 and inspections.",
       "c1": "Door access only opens inside the geofence: a home-office check-in (NOM-037) never unlocks physical doors.",
-      "c2": "Formal shift, lateness and overtime logs per person and company, supporting workload monitoring under NOM-035.",
+      "c2": "Formal electronic logs of 40-hour shifts, lateness and overtime per person and company, supporting labor reform and NOM-035 compliance.",
       "c3": "Signed leave receipts and organized evidence, ready to present in an audit.",
       "tagRemote": "On-site or home office (NOM-037)",
       "tagMulti": "Data isolated per company"
     },
     "guides": {
       "eyebrow": "Practical guides",
-      "title": "Learn more about time clocks, NOM-035 and NOM-037",
-      "subtitle": "Clear guides to run cloud attendance tracking and keep your team ready for labor audits.",
+      "title": "Learn more about the 40-hour workweek, time clocks, NOM-035 and NOM-037",
+      "subtitle": "Clear guides to run cloud attendance tracking and keep your team ready for labor compliance.",
       "read": "Read guide",
       "viewAll": "View all guides"
     },
@@ -969,7 +972,9 @@ const telegram = computed(() => [
       "q5": "Can I manage multiple legal entities with the same time clocks?",
       "a5": "Yes. Each legal entity has isolated data and employee files: every attendance record belongs to the employing company, keeping reports separate even when sharing a site or time clocks.",
       "q6": "What reports does Clocc generate and how does Telegram work?",
-      "a6": "You can export attendance, hours worked, tardiness, absences and overtime in Excel, PDF or Word from the web console or by asking Clocc's Telegram bot in plain language."
+      "a6": "You can export attendance, hours worked, tardiness, absences and overtime in Excel, PDF or Word from the web console or by asking Clocc's Telegram bot in plain language.",
+      "q7": "Does Clocc help with Mexico's 40-hour workweek attendance compliance?",
+      "a7": "Yes. Clocc keeps formal electronic records of clock-ins, clock-outs, accumulated regular hours and overtime per employee and company, giving you audit-ready compliance evidence for the 40-hour workweek."
     },
     "cta": {
       "title": "Get your team's attendance in order with Clocc",

@@ -518,6 +518,157 @@ export const CLOCC_GUIDES: CloccGuide[] = [
       },
     },
   },
+  {
+    slug: "jornada-de-40-horas-control-de-asistencia",
+    publishedAt: "2026-12-04",
+    updatedAt: "2026-12-04",
+    image: "https://codegahp.com/img/clocc/panel-claro.webp",
+    copy: {
+      es: {
+        title: "Jornada laboral de 40 horas: control de asistencia y cumplimiento normativo en México",
+        seoTitle:
+          "Jornada de 40 Horas: Control de Asistencia y Cumplimiento Normativo — Clocc · CODEGAHP",
+        description:
+          "Guía práctica para adaptar tu control de asistencia a la jornada laboral de 40 horas en México: registro electrónico de entradas y salidas, control de horas extra y evidencia para cumplimiento normativo con Clocc.",
+        keywords:
+          "jornada de 40 horas, control de asistencia jornada de 40 horas, cumplimiento normativo 40 horas laborales, reforma laboral 40 horas México, registro electrónico de jornada laboral, horas extra 40 horas, reloj checador 40 horas, Clocc, CODEGAHP",
+        category: "Jornada de 40 horas",
+        readingTime: "6 min de lectura",
+        excerpt:
+          "Cómo preparar tu registro de asistencia, turnos y control de tiempo extra para cumplir con la normativa de la jornada laboral de 40 horas sin cambiar tus relojes checadores.",
+        intro:
+          "La transición hacia la jornada laboral de 40 horas en México pone el foco en algo muy concreto: demostrar con precisión cuántas horas ordinarias y extraordinarias trabaja cada persona. Llevar el control en hojas sueltas o sin trazabilidad ya no alcanza; un registro electrónico formal de asistencia es la pieza clave para el cumplimiento normativo ante cualquier revisión laboral.",
+        keyTakeawaysTitle: "Qué exige en la práctica el cumplimiento de la jornada de 40 horas",
+        keyTakeaways: [
+          "Registro electrónico verificable de entradas, salidas y horas acumuladas por trabajador y por semana.",
+          "Separación clara entre horas ordinarias y tiempo extra para evitar pagos incorrectos o sanciones.",
+          "Control centralizado de turnos, descansos, vacaciones y permisos autorizados por RRHH.",
+          "Evidencia ordenada y exportable por razón social, integrando relojes checadores actuales y home office.",
+        ],
+        sections: [
+          {
+            id: "por-que-importa-registro",
+            heading: "Por qué el control de asistencia es clave en la norma de 40 horas",
+            paragraphs: [
+              "Al reducirse el tope semanal de horas ordinarias, el margen de error en el control de horarios se vuelve mucho más estrecho. Una hora mal registrada o un turno sin cierre claro puede convertirse rápidamente en tiempo extra no previsto o en observaciones durante una inspección de la STPS.",
+              "Contar con un registro electrónico confiable protege tanto a la empresa como al trabajador: deja constancia objetiva de la jornada real, los días de descanso y las horas extra autorizadas.",
+            ],
+            bullets: [
+              "Elimina discrepancias entre lo trabajado en planta u oficina y lo reportado en nómina.",
+              "Permite detectar a tiempo cuando un área supera su tope semanal de horas.",
+              "Respalda el cumplimiento normativo conjunto con la NOM-035 (cargas de trabajo) y la NOM-037 (teletrabajo).",
+            ],
+          },
+          {
+            id: "horas-ordinarias-y-extra",
+            heading: "Control preciso de horas ordinarias, retardos y tiempo extra",
+            paragraphs: [
+              "Con Clocc, cada checada de tus relojes checadores actuales —y cada registro remoto con geocerca— se consolida automáticamente en la nube. Así puedes ver en tiempo real las horas acumuladas de la semana, quién acumula tiempo extra y qué incidencias requieren autorización.",
+            ],
+            callout: {
+              title: "Alertas y resúmenes directos en Telegram",
+              body: "Sin abrir la computadora, puedes preguntarle al asistente de Clocc en Telegram el resumen semanal de horas acumuladas y tiempo extra de toda tu plantilla y recibir el archivo en Excel o PDF al instante.",
+            },
+          },
+          {
+            id: "sin-cambiar-infraestructura",
+            heading: "Cumplimiento normativo sin reemplazar tus relojes checadores",
+            paragraphs: [
+              "Adaptarte a la jornada de 40 horas no requiere invertir en hardware nuevo. Clocc se conecta a los relojes checadores que ya operan en tus oficinas o plantas mediante un agente ligero en tu red local, y separa los expedientes por razón social para que cada empresa tenga su evidencia lista para auditar.",
+            ],
+          },
+        ],
+        faqs: [
+          {
+            q: "¿Clocc sirve para el cumplimiento normativo de la jornada de 40 horas?",
+            a: "Sí. Clocc registra de forma electrónica las entradas, salidas, horas acumuladas, retardos, horas extra, vacaciones y permisos con comprobante en PDF, generando evidencia formal y ordenada para revisiones laborales.",
+          },
+          {
+            q: "¿Cómo ayuda Clocc a controlar el límite semanal de horas y el tiempo extra?",
+            a: "La consola web y el asistente de Telegram muestran las horas acumuladas y el tiempo extra por persona o por equipo en el periodo que elijas, permitiéndote actuar antes de que se disparen las horas extraordinarias.",
+          },
+          {
+            q: "¿Necesito comprar relojes checadores nuevos para llevar el registro electrónico?",
+            a: "No. Clocc se conecta a tus relojes checadores actuales dentro de tu propia red local y también integra a tu personal de home office con geocerca en la misma cuenta.",
+          },
+        ],
+        ctaTitle: "Prepara tu empresa para la jornada de 40 horas con Clocc",
+        ctaDesc:
+          "Lleva un registro electrónico de asistencia, horas extra y cumplimiento normativo sin cambiar tus relojes checadores actuales.",
+      },
+      en: {
+        title: "40-hour workweek in Mexico: attendance tracking and labor compliance",
+        seoTitle:
+          "40-Hour Workweek Attendance Tracking & Labor Compliance — Clocc · CODEGAHP",
+        description:
+          "Practical guide to adapting attendance tracking for Mexico's 40-hour workweek reform: electronic time logs, overtime control and audit-ready compliance evidence with Clocc.",
+        keywords:
+          "40-hour workweek Mexico, attendance tracking 40 hours, labor compliance Mexico, electronic time tracking, overtime control, cloud time clock, Clocc, CODEGAHP",
+        category: "40-hour workweek",
+        readingTime: "6 min read",
+        excerpt:
+          "How to prepare your attendance records, schedules and overtime tracking for Mexico's 40-hour workweek compliance without replacing your time clocks.",
+        intro:
+          "Transitioning to a 40-hour workweek in Mexico makes accurate, verifiable tracking of regular and overtime hours essential. Electronic attendance logs give HR and operations the formal evidence needed for labor compliance and inspections.",
+        keyTakeawaysTitle: "What 40-hour workweek compliance requires in practice",
+        keyTakeaways: [
+          "Verifiable electronic logs of clock-ins, clock-outs and weekly accumulated hours per employee.",
+          "Clear separation between regular hours and overtime to avoid payroll errors or penalties.",
+          "Centralized control of shifts, rest days, vacations and HR-approved permits.",
+          "Audit-ready reports isolated per legal entity across physical time clocks and home office.",
+        ],
+        sections: [
+          {
+            id: "por-que-importa-registro",
+            heading: "Why electronic attendance tracking matters under the 40-hour rule",
+            paragraphs: [
+              "With a tighter weekly regular-hours cap, untracked shifts quickly turn into unplanned overtime or audit findings. Formal electronic attendance records protect both employer and employees with objective shift data.",
+            ],
+            bullets: [
+              "Eliminates mismatches between on-site hours and payroll reports.",
+              "Spots teams approaching weekly hour limits early.",
+              "Reinforces NOM-035 workload management and NOM-037 telework compliance.",
+            ],
+          },
+          {
+            id: "horas-ordinarias-y-extra",
+            heading: "Tracking regular hours, tardiness and overtime accurately",
+            paragraphs: [
+              "Clocc consolidates punches from your existing time clocks and geofenced remote check-ins in the cloud, giving real-time visibility into weekly hours and overtime.",
+            ],
+            callout: {
+              title: "Instant summaries via Telegram",
+              body: "Ask Clocc's Telegram assistant for weekly hours and overtime summaries across your team and receive Excel or PDF reports straight in chat.",
+            },
+          },
+          {
+            id: "sin-cambiar-infraestructura",
+            heading: "Compliance without replacing your time clocks",
+            paragraphs: [
+              "Clocc connects to the time clocks already running on your network via a lightweight local agent and isolates records per legal entity so every company stays audit-ready.",
+            ],
+          },
+        ],
+        faqs: [
+          {
+            q: "Does Clocc support 40-hour workweek compliance in Mexico?",
+            a: "Yes. Clocc maintains electronic records of clock-ins, clock-outs, accumulated hours, overtime, vacations and HR-approved permits with PDF receipts ready for audits.",
+          },
+          {
+            q: "How does Clocc help monitor weekly hours and overtime?",
+            a: "Both the web console and Telegram assistant show accumulated hours and overtime per person or team for any period, helping managers act before overtime escalates.",
+          },
+          {
+            q: "Do we need new time clocks for electronic attendance tracking?",
+            a: "No. Clocc connects to your current time clocks on your local network and unifies them with geofenced home-office check-ins.",
+          },
+        ],
+        ctaTitle: "Get ready for the 40-hour workweek with Clocc",
+        ctaDesc:
+          "Run electronic attendance, overtime tracking and labor compliance without replacing your current time clocks.",
+      },
+    },
+  },
 ];
 
 export function getCloccGuideBySlug(slug: string): CloccGuide | undefined {

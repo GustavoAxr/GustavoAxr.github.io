@@ -98,7 +98,7 @@ useHead(() => ({
 
     <!-- Listado de guías -->
     <section class="container mx-auto max-w-5xl px-4 py-14 lg:py-20">
-      <div class="grid gap-8 md:grid-cols-3">
+      <div class="grid gap-8 md:grid-cols-2">
         <NuxtLinkLocale
           v-for="guide in guides"
           :key="guide.slug"
@@ -174,15 +174,15 @@ useHead(() => ({
 {
   "es": {
     "seo": {
-      "title": "Guías de Relojes Checadores, NOM-035 y NOM-037 — Clocc · CODEGAHP",
-      "description": "Guías prácticas sobre registro de relojes checadores en la nube, control de asistencia para NOM-035 y teletrabajo con geocerca bajo la NOM-037 en México.",
-      "keywords": "guías NOM-035, NOM-037 teletrabajo, relojes checadores en la nube, control de asistencia México, Clocc, CODEGAHP"
+      "title": "Guías de Jornada de 40 Horas, Relojes Checadores, NOM-035 y NOM-037 — Clocc · CODEGAHP",
+      "description": "Guías prácticas sobre control de asistencia para la jornada laboral de 40 horas, registro de relojes checadores en la nube, cumplimiento normativo NOM-035 y teletrabajo NOM-037 en México.",
+      "keywords": "jornada de 40 horas, cumplimiento normativo 40 horas laborales, guías NOM-035, NOM-037 teletrabajo, relojes checadores en la nube, control de asistencia México, Clocc, CODEGAHP"
     },
     "hero": {
       "eyebrow": "Guías prácticas de Clocc",
-      "titleBefore": "Control de asistencia, relojes checadores y ",
-      "titleHighlight": "cumplimiento laboral",
-      "subtitle": "Recursos claros para conectar tus relojes checadores a la nube, respaldar jornadas y horas extra para la NOM-035 y ordenar el home office bajo la NOM-037."
+      "titleBefore": "Control de asistencia, jornada de 40 horas y ",
+      "titleHighlight": "cumplimiento normativo",
+      "subtitle": "Recursos claros para preparar tu empresa ante la jornada laboral de 40 horas, conectar tus relojes checadores a la nube y respaldar auditorías de NOM-035 y NOM-037."
     },
     "readGuide": "Leer guía",
     "cta": {
@@ -194,15 +194,15 @@ useHead(() => ({
   },
   "en": {
     "seo": {
-      "title": "Time Clocks, NOM-035 & NOM-037 Attendance Guides — Clocc · CODEGAHP",
-      "description": "Practical guides on connecting existing time clocks to the cloud, NOM-035 attendance compliance and geofenced home office under Mexico's NOM-037.",
-      "keywords": "NOM-035 guide, NOM-037 remote work, cloud time clocks, attendance tracking Mexico, Clocc, CODEGAHP"
+      "title": "40-Hour Workweek, Time Clocks, NOM-035 & NOM-037 Guides — Clocc · CODEGAHP",
+      "description": "Practical guides on 40-hour workweek attendance tracking, connecting existing time clocks to the cloud, NOM-035 compliance and geofenced home office under Mexico's NOM-037.",
+      "keywords": "40-hour workweek Mexico, labor compliance, NOM-035 guide, NOM-037 remote work, cloud time clocks, attendance tracking Mexico, Clocc, CODEGAHP"
     },
     "hero": {
       "eyebrow": "Clocc practical guides",
-      "titleBefore": "Attendance tracking, time clocks and ",
+      "titleBefore": "Attendance tracking, 40-hour workweek and ",
       "titleHighlight": "labor compliance",
-      "subtitle": "Clear guides to connect existing time clocks to the cloud, back up shifts and overtime for NOM-035 and streamline home office under NOM-037."
+      "subtitle": "Clear guides to prepare for the 40-hour workweek, connect existing time clocks to the cloud, and back up NOM-035 and NOM-037 audits."
     },
     "readGuide": "Read guide",
     "cta": {

@@ -164,6 +164,25 @@
   </url>
 
   <url>
+    <loc>https://codegahp.com/guias/jornada-de-40-horas-control-de-asistencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias/jornada-de-40-horas-control-de-asistencia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias/jornada-de-40-horas-control-de-asistencia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias/jornada-de-40-horas-control-de-asistencia" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codegahp.com/en/guias/jornada-de-40-horas-control-de-asistencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias/jornada-de-40-horas-control-de-asistencia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias/jornada-de-40-horas-control-de-asistencia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias/jornada-de-40-horas-control-de-asistencia" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://codegahp.com/proyectos</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/proyectos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/proyectos" />
