@@ -77,13 +77,90 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/servicios/clocc" />
     <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/servicios/clocc" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/servicios/clocc" />
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://codegahp.com/img/clocc/panel-claro.webp</image:loc>
       <image:title>Clocc — Time clock attendance tracking and NOM-035 compliance</image:title>
     </image:image>
+  </url>
+
+  <!-- ============ Guías prácticas de Clocc (ES + EN con hreflang) ============ -->
+  <url>
+    <loc>https://codegahp.com/guias</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codegahp.com/en/guias</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://codegahp.com/guias/relojes-checadores-en-la-nube</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias/relojes-checadores-en-la-nube" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias/relojes-checadores-en-la-nube" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias/relojes-checadores-en-la-nube" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codegahp.com/en/guias/relojes-checadores-en-la-nube</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias/relojes-checadores-en-la-nube" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias/relojes-checadores-en-la-nube" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias/relojes-checadores-en-la-nube" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://codegahp.com/guias/nom-035-control-de-asistencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias/nom-035-control-de-asistencia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias/nom-035-control-de-asistencia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias/nom-035-control-de-asistencia" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codegahp.com/en/guias/nom-035-control-de-asistencia</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias/nom-035-control-de-asistencia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias/nom-035-control-de-asistencia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias/nom-035-control-de-asistencia" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://codegahp.com/guias/nom-037-home-office-geocerca</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias/nom-037-home-office-geocerca" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias/nom-037-home-office-geocerca" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias/nom-037-home-office-geocerca" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://codegahp.com/en/guias/nom-037-home-office-geocerca</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://codegahp.com/guias/nom-037-home-office-geocerca" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://codegahp.com/en/guias/nom-037-home-office-geocerca" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codegahp.com/guias/nom-037-home-office-geocerca" />
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <url>

@@ -20,7 +20,9 @@ const { servicesMenu } = useServices();
 const footerLinks = {
   company: [
     { name: "companyAbout", to: "/#about" },
+    { name: "companyClocc", to: "/servicios/clocc" },
     { name: "companyLidia", to: "/servicios/lidia" },
+    { name: "companyGuides", to: "/guias" },
     { name: "companyProjects", to: "/proyectos" },
   ],
   legal: [
@@ -325,7 +327,9 @@ const technologies = ["Vue.js", "Nuxt", "TypeScript", "Laravel", "Java", "AWS"];
     "headingSupport": "Soporte",
     "headingLegal": "Legal",
     "companyAbout": "Sobre Nosotros",
+    "companyClocc": "Clocc",
     "companyLidia": "LIDIA",
+    "companyGuides": "Guías",
     "companyProjects": "Proyectos",
     "legalPrivacy": "Política de Privacidad",
     "legalTerms": "Términos de Servicio",
@@ -354,7 +358,9 @@ const technologies = ["Vue.js", "Nuxt", "TypeScript", "Laravel", "Java", "AWS"];
     "headingSupport": "Support",
     "headingLegal": "Legal",
     "companyAbout": "About Us",
+    "companyClocc": "Clocc",
     "companyLidia": "LIDIA",
+    "companyGuides": "Guides",
     "companyProjects": "Projects",
     "legalPrivacy": "Privacy Policy",
     "legalTerms": "Terms of Service",

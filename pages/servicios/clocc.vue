@@ -28,8 +28,19 @@ import {
 import CloccShowcase from "@/components/landing/CloccShowcase.vue";
 import IPhoneFrame from "@/components/landing/IPhoneFrame.vue";
 import CloccAppMovil from "@/components/mockup/clocc/CloccAppMovil.vue";
+import { CLOCC_GUIDES, type GuideLocale } from "@/lib/cloccGuides";
 
 const { t, locale } = useI18n({ useScope: "local" });
+const lang = computed<GuideLocale>(() => (locale.value === "en" ? "en" : "es"));
+
+const guides = computed(() =>
+  CLOCC_GUIDES.map((g) => ({
+    slug: g.slug,
+    category: g.copy[lang.value].category,
+    title: g.copy[lang.value].title,
+    excerpt: g.copy[lang.value].excerpt,
+  })),
+);
 
 const CLOCC_OG_IMAGE = "https://codegahp.com/img/clocc/panel-claro.webp";
 
@@ -559,6 +570,75 @@ const telegram = computed(() => [
       </div>
     </section>
 
+    <!-- ============ GUÍAS PRÁCTICAS (SEO cluster) ============ -->
+    <section
+      id="clocc-guias"
+      class="border-t border-slate-100 dark:border-slate-900"
+    >
+      <div class="container mx-auto max-w-7xl px-4 py-16 lg:py-20">
+        <div class="mx-auto mb-12 max-w-2xl text-center">
+          <span
+            class="text-xs font-semibold uppercase tracking-[0.2em] text-primary"
+          >
+            {{ t("guides.eyebrow") }}
+          </span>
+          <h2
+            class="mt-3 text-3xl font-bold text-slate-900 dark:text-white md:text-4xl"
+          >
+            {{ t("guides.title") }}
+          </h2>
+          <p class="mt-3 text-slate-500 dark:text-slate-400">
+            {{ t("guides.subtitle") }}
+          </p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-3">
+          <NuxtLinkLocale
+            v-for="g in guides"
+            :key="g.slug"
+            :to="`/guias/${g.slug}`"
+            class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900/50"
+          >
+            <div>
+              <span
+                class="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary"
+              >
+                {{ g.category }}
+              </span>
+              <h3
+                class="mt-4 text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary dark:text-white"
+              >
+                {{ g.title }}
+              </h3>
+              <p
+                class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400"
+              >
+                {{ g.excerpt }}
+              </p>
+            </div>
+            <span
+              class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
+            >
+              {{ t("guides.read") }}
+              <ArrowRight
+                class="h-4 w-4 transition-transform group-hover:translate-x-1"
+              />
+            </span>
+          </NuxtLinkLocale>
+        </div>
+
+        <div class="mt-8 text-center">
+          <NuxtLinkLocale
+            to="/guias"
+            class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline"
+          >
+            {{ t("guides.viewAll") }}
+            <ArrowRight class="h-4 w-4" />
+          </NuxtLinkLocale>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ PREGUNTAS FRECUENTES ============ -->
     <section
       id="clocc-faq"
@@ -734,6 +814,13 @@ const telegram = computed(() => [
       "tagRemote": "Gabinete o home office (NOM-037)",
       "tagMulti": "Datos aislados por empresa"
     },
+    "guides": {
+      "eyebrow": "Guías prácticas",
+      "title": "Aprende más sobre relojes checadores, NOM-035 y NOM-037",
+      "subtitle": "Recursos claros para implementar control de asistencia en la nube y respaldar tus auditorías laborales.",
+      "read": "Leer guía",
+      "viewAll": "Ver todas las guías"
+    },
     "faq": {
       "eyebrow": "Preguntas frecuentes",
       "title1": "Dudas comunes sobre ",
@@ -859,6 +946,13 @@ const telegram = computed(() => [
       "c3": "Signed leave receipts and organized evidence, ready to present in an audit.",
       "tagRemote": "On-site or home office (NOM-037)",
       "tagMulti": "Data isolated per company"
+    },
+    "guides": {
+      "eyebrow": "Practical guides",
+      "title": "Learn more about time clocks, NOM-035 and NOM-037",
+      "subtitle": "Clear guides to run cloud attendance tracking and keep your team ready for labor audits.",
+      "read": "Read guide",
+      "viewAll": "View all guides"
     },
     "faq": {
       "eyebrow": "Frequently asked questions",
